@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VenCraft-Pub · Agence de création &amp; de publicité digitale</title>
+<meta name="description" content="Nous concevons vos sites, menus numériques et boutiques en ligne, puis nous sponsorisons vos pages pour attirer vos prochains clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5f2ea;--navy:#140f2e;--purple:#7b3fe4;--lime:#d9ff2f;--ink:#140f2e;--muted:#5d5878;--line:#d9d4c6;--pad:clamp(20px,5.5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans","Segoe UI",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;-webkit-text-size-adjust:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+.wrap{max-width:calc(1160px + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--purple)}
+h1,h2,h3,.m i,.camp h2{font-family:"Bricolage Grotesque","DM Sans",sans-serif}
+h1,h2{letter-spacing:-.035em;line-height:1.02;font-weight:800}
+h2{font-size:clamp(1.9rem,4.4vw,3rem)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;border:2px solid var(--navy);transition:transform .2s,background .2s;cursor:pointer;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--purple);border-color:var(--purple);color:#fff}
+.btn-o{background:transparent}
+/* header */
+header{position:sticky;top:0;z-index:50;padding:14px 0;background:rgba(245,242,234,.92);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Poppins","DM Sans",sans-serif;font-weight:600;font-size:1.3rem;letter-spacing:-.01em;color:var(--navy)}
+.logo img{width:34px;height:auto}.logo b{color:var(--purple);font-weight:600}
+.pill{display:flex;gap:6px;background:#fff;border-radius:999px;padding:8px 10px;border:1px solid var(--line)}
+.pill a{padding:6px 16px;font-size:.85rem;font-weight:600;border-radius:999px}
+.pill a:hover{background:var(--cream)}
+.cta-nav{background:var(--navy);color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;font-size:.85rem}
+.burger{display:none;background:none;border:2px solid var(--navy);border-radius:10px;width:44px;height:44px;cursor:pointer;font-size:1.3rem}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 46.3%;gap:40px;align-items:start;padding-block:70px 90px}
+.hero h1{font-size:clamp(2.7rem,5.2vw,4.6rem);line-height:.98;letter-spacing:-.045em;margin:22px 0 24px;max-width:7.1em}
+.hl{background:var(--lime);padding:0 .15em;border-radius:12px;display:inline-block;line-height:1.1}
+.hero p{color:#46406a;max-width:500px;margin-bottom:28px;font-size:1.1rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.collage{position:relative;aspect-ratio:537/559;width:100%;margin-left:auto}
+.collage img{position:absolute;object-fit:cover;border-radius:clamp(14px,4.5%,24px);display:block}
+.c1{top:0;right:0;width:96.8%;height:71.4%}
+.c2{left:0;top:39.4%;width:35%;height:60.6%;z-index:2}
+.c3{left:46.2%;top:71.6%;width:46.4%;height:26.6%}
+/* marquee */
+.marquee{background:var(--navy);color:var(--lime);overflow:hidden;white-space:nowrap;padding:18px 0}
+.track{display:inline-flex;gap:32px;animation:mq 28s linear infinite;font-weight:800;font-size:1.3rem;letter-spacing:-.02em}
+.track span{display:inline-flex;gap:32px;align-items:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* services */
+section{padding:88px 0}
+.svc-list{margin-top:48px;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:50px 1fr 1.1fr 30px;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.svc i{font-style:normal;color:var(--purple);font-weight:800;font-size:.9rem}
+.svc h3{font-size:clamp(1.3rem,2.4vw,1.75rem);letter-spacing:-.02em}
+.svc p{color:var(--muted);font-size:.92rem}
+.svc span{font-size:1.2rem}
+/* portfolio */
+.pf-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin:10px 0 36px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:.85rem;font-weight:600;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.card{grid-column:span 4;display:flex;flex-direction:column}
+.card.big:nth-child(1){grid-column:span 7}.card.big:nth-child(2){grid-column:span 5}
+.card.hide{display:none}
+.ph{aspect-ratio:368/297;border:2px dashed #a98bf0;border-radius:24px;background:repeating-linear-gradient(135deg,#efeaff 0 12px,#e6deff 12px 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;color:var(--purple);font-size:.8rem;font-weight:700;transition:transform .2s}
+.card.big .ph{aspect-ratio:auto;flex:1;min-height:0}
+.card.big:nth-child(1) .ph{aspect-ratio:663/417;flex:none}
+.card.big:nth-child(2) .ph{aspect-ratio:auto}
+.card:hover .ph{transform:translateY(-3px)}
+.ph small{font-weight:400;opacity:.8;margin-top:4px}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-weight:700}
+.tag{background:var(--navy);color:var(--lime);font-size:.68rem;padding:5px 12px;border-radius:999px;font-weight:800;white-space:nowrap}
+/* campagnes */
+.camp{background:var(--navy);color:#fff}
+.camp .eyebrow{color:var(--lime)}
+.camp-in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.camp h2{margin:14px 0 20px}
+.camp p{color:#b9b4d4;max-width:44ch}
+.steps{list-style:none;margin-top:32px;border-top:1px solid #3a3360}
+.steps li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:16px 0;border-bottom:1px solid #3a3360;font-size:.92rem}
+.steps b{color:var(--lime)}.steps strong{display:block;font-size:.95rem}.steps span{color:#b9b4d4}
+.poster{border-radius:20px;overflow:hidden;border:2px solid #3a3360;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.poster{aspect-ratio:551/521}.poster img{width:100%;height:100%;object-fit:cover;object-position:top}
+/* méthode */
+.m-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px}
+.m{border-top:4px solid var(--purple);padding-top:18px}
+.m:last-child{border-color:var(--lime)}
+.m i{font-style:normal;font-weight:800;font-size:2rem;color:var(--purple);letter-spacing:-.03em}
+.m h3{font-size:1.15rem;margin:8px 0 6px}.m p{color:var(--muted);font-size:.9rem;max-width:26ch}
+/* contact */
+.contact{background:var(--purple);color:#fff;border-radius:28px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-bottom:88px}
+.contact h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+.cbtns{display:flex;flex-direction:column;gap:12px}
+.cbtns .btn{width:100%;word-break:break-word}
+.b-lime{background:var(--lime);border-color:var(--lime);color:var(--navy);font-weight:800}
+.b-out{border-color:#fff;color:#fff}
+footer{background:var(--navy);color:#cfcae6;padding:36px 0;font-size:.82rem}
+.f-in{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .logo{color:#fff}footer .logo b{color:#a98bf0}
+/* tarifs */
+.tar h2{margin:14px 0 8px}
+.grp{font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:44px 0 16px}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.plan{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--cream);border:1px solid var(--line);border-radius:24px;padding:28px 24px 24px}
+.plan h3{font-size:1.35rem;letter-spacing:-.02em}
+.plan .rng{color:var(--muted);font-size:.92rem}
+.price{font-family:"Bricolage Grotesque","DM Sans",sans-serif;font-weight:800;font-size:2.3rem;letter-spacing:-.04em;line-height:1.05;margin:14px 0 18px;min-height:4.1rem;display:flex;flex-wrap:wrap;align-items:flex-end;align-content:flex-end;column-gap:8px}
+.price small{font-size:.95rem;letter-spacing:0;font-weight:700;color:var(--muted)}
+.price em{display:block;width:100%;font-style:normal;font-family:"DM Sans",sans-serif;font-size:.82rem;letter-spacing:0;font-weight:600;color:var(--muted);margin-bottom:2px}
+.plan .btn{margin-top:auto;padding:12px 18px;font-size:.9rem}
+.plan.pop{background:var(--navy);color:#fff;border-color:var(--navy)}
+.plan.pop .rng,.plan.pop .price small{color:#b9b4d4}
+.plan.pop .btn{background:var(--lime);border-color:var(--lime);color:var(--navy);font-weight:800}
+.badge{position:absolute;top:-12px;right:20px;background:var(--lime);color:var(--navy);font-size:.7rem;font-weight:800;padding:5px 12px;border-radius:999px}
+.incl{margin-top:20px;background:#efeaff;border-radius:18px;padding:20px 24px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:.92rem;color:#3b3560}
+.incl b{color:var(--purple)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.duo .plan{padding:28px}
+.duo .plan p:not(.price){color:var(--muted);font-size:.92rem}
+.socials{display:flex;gap:10px}
+.soc{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:2px solid currentColor;transition:transform .2s,background .2s,color .2s}
+.soc svg{width:22px;height:22px}
+.soc:hover{transform:translateY(-2px);background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.cbtns .socials{justify-content:center;margin-top:6px}
+footer .soc{width:40px;height:40px;color:#cfcae6;border-color:#3a3360}
+footer .soc svg{width:18px;height:18px}
+/* ===== Vie & animations au scroll ===== */
+:root{--muted:#4d4770;--ease:cubic-bezier(.22,.61,.36,1);--dx:48px}
+main#top{position:relative;z-index:0;overflow-x:clip}
+html{overflow-x:clip}
+main#top::before,main#top::after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(10px)}
+main#top::before{width:560px;height:560px;right:-140px;top:20px;background:radial-gradient(circle,rgba(123,63,228,.17),transparent 65%);animation:drift 14s ease-in-out infinite alternate}
+main#top::after{width:420px;height:420px;left:-140px;top:420px;background:radial-gradient(circle,rgba(217,255,47,.28),transparent 65%);animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate3d(-30px,40px,0)}}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+/* révélation */
+.js .rv{opacity:0;transform:translate3d(var(--tx,0),var(--ty,28px),0) scale(var(--s,1));transition:opacity .9s var(--ease),transform .9s var(--ease);will-change:opacity,transform}
+.js .rv-left{--tx:calc(var(--dx) * -1);--ty:0px}
+.js .rv-right{--tx:var(--dx);--ty:0px}
+.js .rv-zoom{--s:.94;--ty:20px}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.done{opacity:1;transform:none;will-change:auto;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s,border-color .3s;transition-delay:0s!important}
+.c2.done{animation:float 8s ease-in-out infinite}
+.c3.done{animation:float 9s ease-in-out 1s infinite}
+/* en-tête, progression, menu actif */
+header{transition:box-shadow .3s,background .3s}
+header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
+#pg{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:linear-gradient(90deg,var(--purple),var(--lime));transform:scaleX(0);transform-origin:left}
+.pill a{transition:background .25s,color .25s}
+.pill a.act{background:var(--navy);color:#fff}
+/* boutons */
+.btn{transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn-p:hover{box-shadow:0 12px 26px rgba(123,63,228,.35)}
+.btn-o:hover{background:var(--navy);color:#fff}
+.b-lime:hover{box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.b-out:hover{background:#fff;color:var(--purple)}
+.cta-nav{transition:transform .25s var(--ease),box-shadow .25s}
+.cta-nav:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,15,46,.25)}
+.btn:active,.cta-nav:active{transform:scale(.97)}
+.marquee:hover .track{animation-play-state:paused}
+/* services : lignes en cartes au survol */
+.svc{margin-inline:-18px;padding-inline:18px;border-radius:18px;transition:background .3s,box-shadow .3s}
+.svc:hover{background:#fff;box-shadow:0 10px 30px rgba(20,15,46,.07)}
+.svc span{transition:transform .3s var(--ease),color .3s}
+.svc:hover span{transform:translate(5px,-5px);color:var(--purple)}
+.svc p{color:#46406a}
+/* tarifs */
+.plan{box-shadow:0 1px 0 rgba(20,15,46,.04)}
+.plan.done:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(20,15,46,.12);border-color:#a98bf0}
+.plan.pop.done:hover{box-shadow:0 24px 44px rgba(123,63,228,.35);border-color:var(--navy)}
+.incl{border:1px solid #ddd2ff}
+/* réalisations */
+.card.pop{animation:pop .5s var(--ease)}
+.card:hover .ph{border-color:var(--purple);border-style:solid;background:repeating-linear-gradient(135deg,#e6deff 0 12px,#ddd2ff 12px 24px)}
+.card .ph{transition:transform .3s var(--ease),background .3s,border-color .3s}
+.filters button{transition:background .25s,color .25s,transform .2s}
+.filters button:hover{transform:translateY(-2px);border-color:var(--navy)}
+/* campagnes */
+.poster.done:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 34px 70px rgba(0,0,0,.5)}
+.steps li{transition:padding-left .3s var(--ease)}
+.steps li:hover{padding-left:10px}
+.camp p,.steps span{color:#cdc8e6}
+/* méthode : cartes */
+.m{background:#fff;border:1px solid var(--line);border-top:4px solid var(--purple);border-radius:20px;padding:22px 20px 24px}
+.m:last-child{border-color:var(--line);border-top-color:var(--lime)}
+.m.done:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(20,15,46,.1)}
+.m p{max-width:none}
+/* contact */
+.contact{background:radial-gradient(circle at 90% 10%,rgba(217,255,47,.25),transparent 45%),var(--purple)}
+@media(max-width:1000px){:root{--dx:0px}}
+@media(max-width:700px){.svc{margin-inline:0}main#top::before{width:340px;height:340px;right:-120px}main#top::after{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+/* tablette */
+@media(max-width:1000px){
+ .pill{display:none}
+ .plans{grid-template-columns:repeat(2,1fr)}
+ .hero{grid-template-columns:1fr;gap:44px;padding-block:36px 64px}
+ .collage{margin:0 auto;max-width:620px}
+ .camp-in{grid-template-columns:1fr;gap:40px}
+ .poster{max-width:560px;margin:0 auto}
+ .m-grid{grid-template-columns:repeat(2,1fr);gap:32px}
+ .card,.card.big:nth-child(n){grid-column:span 6}
+ .card.big:nth-child(1){grid-column:span 12}
+ .card.big:nth-child(2){grid-column:span 12}
+ .card.big:nth-child(2) .ph{aspect-ratio:5/3;flex:none}
+ .burger{display:block}
+ .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:12px var(--pad) 20px;border-bottom:1px solid var(--line);flex-direction:column;gap:4px}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:12px 0;font-weight:600;border-bottom:1px solid var(--line)}
+}
+@media(min-width:1001px){.nav-links{display:none}}
+/* mobile */
+@media(max-width:700px){
+ section{padding:60px 0}
+ .cta-nav{display:none}
+ .svc{grid-template-columns:34px 1fr 24px;gap:6px 12px;padding:20px 0;margin-inline:0}
+ .svc p{grid-column:2/3;grid-row:2}
+ .svc span{grid-row:1;grid-column:3}
+ .card,.card.big:nth-child(n){grid-column:span 12}
+ .grid{gap:20px}
+ .plans,.duo{grid-template-columns:1fr}
+ .incl{grid-template-columns:1fr}
+ .price{font-size:2.1rem}
+ .contact{grid-template-columns:1fr;margin-bottom:60px}
+ .m-grid{gap:26px 18px}
+ .track{font-size:1.05rem}
+ .f-in{flex-direction:column;text-align:center}
+ .btns .btn{flex:1 1 100%}
+}
+@media(max-width:380px){.m-grid{grid-template-columns:1fr}.logo{font-size:1.1rem}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top" aria-label="VenCraft-Pub">
+   <img src="images/logo-vencraft.png" width="34" height="34" alt="">
+   <span>Ven<b>Craft-Pub</b></span>
+  </a>
+  <nav class="pill" aria-label="Navigation principale">
+   <a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#realisations">Réalisations</a><a href="#campagnes">Campagnes</a><a href="#methode">Méthode</a>
+  </nav>
+  <a class="cta-nav" href="https://wa.me/2250151030757" target="_blank" rel="noopener">Devis sur WhatsApp</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('m');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+ </div>
+ <div class="nav-links" id="m" onclick="this.classList.remove('open')">
+  <a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#realisations">Réalisations</a><a href="#campagnes">Campagnes</a><a href="#methode">Méthode</a>
+  <a href="https://wa.me/2250151030757" target="_blank" rel="noopener" style="color:var(--purple)">Devis sur WhatsApp</a>
+ </div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+ <div>
+  <span class="eyebrow">Agence de création &amp; de publicité digitale</span>
+  <h1>Votre marque mérite d’être <span class="hl">vue</span> et choisie.</h1>
+  <p>Nous concevons vos sites, menus numériques et boutiques en ligne, puis nous sponsorisons vos pages pour attirer vos prochains clients.</p>
+  <div class="btns">
+   <a class="btn btn-p" href="https://wa.me/2250151030757" target="_blank" rel="noopener">Parler à l’équipe</a>
+   <a class="btn btn-o" href="#realisations">Voir nos créations</a>
+  </div>
+ </div>
+ <div class="collage">
+  <img class="c1" src="images/img-hero-site-ordinateur.png" width="1200" height="900" alt="Site d’hôtel réalisé sur ordinateur">
+  <img class="c2" src="images/img-hero-menu-mobile.png" width="600" height="1100" alt="Menu numérique d’un restaurant sur mobile">
+  <img class="c3" src="images/img-hero-boutique.png" width="800" height="500" alt="Boutique en ligne de mode">
+ </div>
+</div>
+
+<div class="marquee" aria-label="Nos services">
+ <div class="track">
+  <span>Sites web <b>✦</b> Menus numériques <b>✦</b> Boutiques en ligne <b>✦</b> Campagnes sponsorisées <b>✦</b></span>
+  <span aria-hidden="true">Sites web <b>✦</b> Menus numériques <b>✦</b> Boutiques en ligne <b>✦</b> Campagnes sponsorisées <b>✦</b></span>
+ </div>
+</div>
+
+<section id="services"><div class="wrap">
+ <span class="eyebrow">Ce que nous faisons</span>
+ <h2 style="margin-top:14px;max-width:16ch">Quatre savoir-faire, un seul objectif : vos ventes.</h2>
+ <div class="svc-list">
+  <div class="svc"><i>01</i><h3>Sites web</h3><p>Vitrines rapides et soignées, pensées pour rassurer, convaincre et être trouvées sur Google.</p><span>↗</span></div>
+  <div class="svc"><i>02</i><h3>Menus numériques</h3><p>Restaurants, bars, hôtels : un menu qui s’ouvre d’un scan, avec commande directe.</p><span>↗</span></div>
+  <div class="svc"><i>03</i><h3>Boutiques en ligne</h3><p>Catalogue clair, panier simple, commandes qui arrivent directement sur votre WhatsApp.</p><span>↗</span></div>
+  <div class="svc"><i>04</i><h3>Campagnes &amp; sponsoring</h3><p>Nous sponsorisons vos pages et gérons vos campagnes pour toucher les bonnes personnes.</p><span>↗</span></div>
+ </div>
+</div></section>
+
+<section id="tarifs" class="tar" style="background:#fff"><div class="wrap">
+ <span class="eyebrow">Tarifs</span>
+ <h2>Nos tarifs</h2>
+ <p class="grp">Menus numériques &amp; boutiques en ligne</p>
+ <div class="plans">
+  <article class="plan"><h3>Essentielle</h3><p class="rng">10 à 25 produits</p><p class="price">30 000 <small>FCFA</small></p><a class="btn btn-o" href="https://wa.me/2250151030757?text=Bonjour%2C%20je%20souhaite%20le%20forfait%20Essentielle%20(30%20000%20FCFA)" target="_blank" rel="noopener">Choisir</a></article>
+  <article class="plan pop"><span class="badge">Populaire</span><h3>Populaire</h3><p class="rng">26 à 50 produits</p><p class="price">55 000 <small>FCFA</small></p><a class="btn btn-o" href="https://wa.me/2250151030757?text=Bonjour%2C%20je%20souhaite%20le%20forfait%20Populaire%20(55%20000%20FCFA)" target="_blank" rel="noopener">Choisir</a></article>
+  <article class="plan"><h3>Business</h3><p class="rng">51 à 100 produits</p><p class="price">100 000 <small>FCFA</small></p><a class="btn btn-o" href="https://wa.me/2250151030757?text=Bonjour%2C%20je%20souhaite%20le%20forfait%20Business%20(100%20000%20FCFA)" target="_blank" rel="noopener">Choisir</a></article>
+  <article class="plan"><h3>Sur devis</h3><p class="rng">+ de 100 produits</p><p class="price"><em>À partir de</em>200 000 <small>FCFA</small></p><a class="btn btn-o" href="https://wa.me/2250151030757?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20plus%20de%20100%20produits" target="_blank" rel="noopener">Demander un devis</a></article>
+ </div>
+ <div class="incl"><b>Inclus</b><span>Lien direct (sans nom de domaine), lien Facebook et QR code à imprimer. Photos fournies par vous (ou en supplément). Mises à jour sur forfait mensuel.</span></div>
+ <div class="duo" style="margin-top:44px">
+  <article class="plan"><h3>Site web</h3><p class="rng">Site complet</p><p class="price"><em>À partir de</em>150 000 <small>FCFA</small></p><p>Prix d’entrée, évolutif selon vos besoins.</p><a class="btn btn-o" style="margin-top:18px;align-self:flex-start" href="https://wa.me/2250151030757?text=Bonjour%2C%20je%20souhaite%20un%20site%20web" target="_blank" rel="noopener">Demander un devis</a></article>
+  <article class="plan"><h3>Visibilité &amp; sponsoring</h3><p class="rng">Campagnes pub</p><p class="price"><em>À partir de</em>10 000 <small>FCFA</small></p><p>Ou 35 000 FCFA / mois — hors budget pub.</p><a class="btn btn-o" style="margin-top:18px;align-self:flex-start" href="https://wa.me/2250151030757?text=Bonjour%2C%20je%20souhaite%20lancer%20une%20campagne%20pub" target="_blank" rel="noopener">Demander un devis</a></article>
+ </div>
+</div></section>
+
+<section id="realisations"><div class="wrap">
+ <span class="eyebrow">Portfolio</span>
+ <div class="pf-top">
+  <h2>Nos créations, à visiter.</h2>
+  <div class="filters" role="group" aria-label="Filtrer les réalisations">
+   <button class="on" data-f="all">Tout</button><button data-f="site">Sites</button><button data-f="menu">Menus</button><button data-f="boutique">Boutiques</button>
+  </div>
+ </div>
+ <!-- Pour intégrer une réalisation : remplacer href="#" par l'adresse du projet,
+      et le bloc <div class="ph">…</div> par <img src="images/votre-image.jpg" alt="..."> -->
+ <div class="grid">
+  <a class="card big" data-c="site" href="#"><div class="ph">realisation-01-site.jpg<small>Grande vignette · 1400 × 840 px · lien : adresse du site</small></div><div class="meta">Nom du projet 01<span class="tag">Site web</span></div></a>
+  <a class="card big" data-c="menu" href="#"><div class="ph">realisation-02-menu.jpg<small>Vignette · 1000 × 840 px · lien : adresse du menu</small></div><div class="meta">Nom du projet 02<span class="tag">Menu numérique</span></div></a>
+  <a class="card" data-c="boutique" href="#"><div class="ph">realisation-03-boutique.jpg<small>800 × 600 px</small></div><div class="meta">Nom du projet 03<span class="tag">Boutique</span></div></a>
+  <a class="card" data-c="site" href="#"><div class="ph">realisation-04-site.jpg<small>800 × 600 px</small></div><div class="meta">Nom du projet 04<span class="tag">Site web</span></div></a>
+  <a class="card" data-c="menu" href="#"><div class="ph">realisation-05-menu.jpg<small>800 × 600 px</small></div><div class="meta">Nom du projet 05<span class="tag">Menu numérique</span></div></a>
+ </div>
+</div></section>
+
+<section id="campagnes" class="camp"><div class="wrap camp-in">
+ <div>
+  <span class="eyebrow">Campagnes &amp; sponsoring</span>
+  <h2>Un beau site ne suffit pas. Il faut qu’on le voie.</h2>
+  <p>Nous sponsorisons vos pages et pilotons vos campagnes pour amener des visiteurs qualifiés vers vos créations.</p>
+  <ol class="steps">
+   <li><b>1</b><div><strong>Cibler</strong><span>Qui voulez-vous toucher, et où ?</span></div></li>
+   <li><b>2</b><div><strong>Diffuser</strong><span>Publicités et pages sponsorisées en ligne.</span></div></li>
+   <li><b>3</b><div><strong>Mesurer</strong><span>Nous ajustons selon les résultats.</span></div></li>
+  </ol>
+ </div>
+ <div class="poster"><img src="images/img-campagne-resultats.png" width="1000" height="1040" alt="Publication sponsorisée d’un traiteur sur Facebook" loading="lazy"></div>
+</div></section>
+
+<section id="methode"><div class="wrap">
+ <h2>De votre message à votre mise en ligne.</h2>
+ <div class="m-grid">
+  <div class="m"><i>01</i><h3>Échange</h3><p>Un brief rapide sur WhatsApp.</p></div>
+  <div class="m"><i>02</i><h3>Maquette</h3><p>Vous validez avant le développement.</p></div>
+  <div class="m"><i>03</i><h3>Création</h3><p>Site, menu ou boutique livré et testé.</p></div>
+  <div class="m"><i>04</i><h3>Campagne</h3><p>Sponsoring pour attirer vos clients.</p></div>
+ </div>
+</div></section>
+
+<div class="wrap" id="contact">
+ <div class="contact">
+  <h2>Parlons de votre projet.</h2>
+  <div class="cbtns">
+   <a class="btn b-lime" href="https://wa.me/2250151030757" target="_blank" rel="noopener">WhatsApp : +225 01 51 03 07 57</a>
+   <a class="btn b-out" href="mailto:vencraft254@gmail.com">vencraft254@gmail.com</a>
+   <div class="socials"><a class="soc" href="https://www.facebook.com/share/1JRLJLL2uK/" target="_blank" rel="noopener" aria-label="Notre page Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a><a class="soc" href="https://www.tiktok.com/@vencraftpub" target="_blank" rel="noopener" aria-label="Notre page TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1 0-5.2c.27 0 .53.04.77.12V9.66a5.7 5.7 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V8.9a7.35 7.35 0 0 0 4.3 1.38V7.2a4.3 4.3 0 0 1-3.25-1.38z"/></svg></a></div>
+  </div>
+ </div>
+</div>
+</main>
+
+<footer><div class="wrap f-in">
+ <a class="logo" href="#top"><span>Ven<b>Craft-Pub</b></span></a>
+ <span>Sites web · Menus numériques · Boutiques · Campagnes</span>
+ <div class="socials"><a class="soc" href="https://www.facebook.com/share/1JRLJLL2uK/" target="_blank" rel="noopener" aria-label="Notre page Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a><a class="soc" href="https://www.tiktok.com/@vencraftpub" target="_blank" rel="noopener" aria-label="Notre page TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1 0-5.2c.27 0 .53.04.77.12V9.66a5.7 5.7 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V8.9a7.35 7.35 0 0 0 4.3 1.38V7.2a4.3 4.3 0 0 1-3.25-1.38z"/></svg></a></div><span>© 2026 VenCraft-Pub</span>
+</div></footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');
+  var f=b.dataset.f;
+  document.querySelectorAll('.card').forEach(function(c){c.classList.toggle('hide',f!=='all'&&c.dataset.c!==f)});
+ });
+});
+</script>
+<script>
+(function(){
+ var d=document,h=d.documentElement;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+ h.classList.add('js');
+ var G=[['.hero > div:first-child > *','up'],['.c1','right'],['.c2','left'],['.c3','up'],
+  ['#services .eyebrow, #services h2','up'],['.svc','up'],
+  ['#tarifs .eyebrow, #tarifs h2, #tarifs .grp','up'],['.plans .plan','zoom'],['.incl','up'],['.duo .plan','up'],
+  ['#realisations .eyebrow, .pf-top','up'],['.grid .card','zoom'],
+  ['.camp-in > div:first-child > *','left'],['.poster','right'],
+  ['#methode h2','up'],['.m','up'],['.contact','zoom']];
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;var el=e.target;io.unobserve(el);
+  requestAnimationFrame(function(){el.classList.add('in')});
+  var t=(parseFloat(el.style.transitionDelay)||0)*1000+950;
+  setTimeout(function(){el.classList.add('done')},t);
+ })},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ G.forEach(function(g){
+  d.querySelectorAll(g[0]).forEach(function(el,i){
+   el.classList.add('rv');
+   if(g[1]!=='up')el.classList.add('rv-'+g[1]);
+   var sib=el.parentElement.children,k=Array.prototype.indexOf.call(sib,el);
+   el.style.transitionDelay=(Math.min(g[0].indexOf('.hero')===0||/plan|card|\.m$|svc/.test(g[0])?i:0,5)*.09)+'s';
+   io.observe(el);
+  });
+ });
+ /* barre de progression + en-tête */
+ var bar=d.createElement('div');bar.id='pg';d.body.appendChild(bar);
+ var hd=d.querySelector('header'),tick=false;
+ function upd(){var m=h.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?scrollY/m:0)+')';hd.classList.toggle('sc',scrollY>10);tick=false}
+ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
+ /* menu actif */
+ var links={};d.querySelectorAll('.pill a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+ var so=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){Object.keys(links).forEach(function(k){links[k].classList.remove('act')});var a=links[e.target.id];if(a)a.classList.add('act')}
+ })},{rootMargin:'-45% 0px -50% 0px'});
+ Object.keys(links).forEach(function(id){var s=d.getElementById(id);if(s)so.observe(s)});
+ addEventListener('scroll',function(){if(scrollY<200)Object.keys(links).forEach(function(k){links[k].classList.remove('act')})},{passive:true});
+ /* filtre : petite animation */
+ d.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+  d.querySelectorAll('.card:not(.hide)').forEach(function(c){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')})})});
+})();
+</script>
+</body>
+</html>
