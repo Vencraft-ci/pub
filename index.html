@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VenCraft-Pub · Agence de création &amp; de publicité digitale</title>
 <meta name="description" content="Nous concevons vos sites, menus numériques et boutiques en ligne, puis nous sponsorisons vos pages pour attirer vos prochains clients.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/logo/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/logo/favicon-192.png">
+<link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f2ea">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
@@ -12,7 +17,7 @@
 :root{--cream:#f5f2ea;--navy:#140f2e;--purple:#7b3fe4;--lime:#d9ff2f;--ink:#140f2e;--muted:#5d5878;--line:#d9d4c6;--pad:clamp(20px,5.5vw,72px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:"DM Sans","Segoe UI",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{font-family:"DM Sans","Segoe UI",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;-webkit-text-size-adjust:100%}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--purple);outline-offset:3px}
@@ -196,6 +201,24 @@ header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
 .contact{background:radial-gradient(circle at 90% 10%,rgba(217,255,47,.25),transparent 45%),var(--purple)}
 @media(max-width:1000px){:root{--dx:0px}}
 @media(max-width:700px){.svc{margin-inline:0}main#top::before{width:340px;height:340px;right:-120px}main#top::after{display:none}}
+/* réalisations cliquables */
+.ph.img{padding:0;border:0;overflow:hidden;position:relative;background:#e9e4f7;box-shadow:0 10px 28px rgba(20,15,46,.1)}
+.ph.img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.ph.img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,15,46,.5));opacity:.55;transition:opacity .3s}
+.card:hover .ph.img{border:0;background:#e9e4f7;box-shadow:0 20px 44px rgba(20,15,46,.2)}
+.card:hover .ph.img img{transform:scale(1.06)}
+.card:hover .ph.img::after{opacity:1}
+.go{position:absolute;left:0;right:0;bottom:16px;margin:auto;width:max-content;max-width:calc(100% - 24px);z-index:2;display:flex;align-items:center;gap:8px;background:var(--navy);color:var(--lime);padding:10px 18px;border-radius:999px;font-size:.82rem;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:background .25s,color .25s}
+.go svg{width:15px;height:15px}
+.card:hover .go,.card:focus-visible .go{background:var(--lime);color:var(--navy)}
+.js .card .go{opacity:0}
+.js .card.in .go{animation:goin .7s var(--ease) .5s both,nudge 2.6s ease-in-out 1.6s infinite}
+@keyframes goin{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes nudge{50%{translate:0 -5px}}
+@media(min-width:1001px){.card:nth-child(3),.card:nth-child(4){grid-column:span 6}.card:nth-child(3) .ph,.card:nth-child(4) .ph{aspect-ratio:4/3}}
+/* en-tête bloquée (collée en haut) */
+header{position:sticky;position:-webkit-sticky;top:0}
+@media(max-width:1000px){header{background:rgba(245,242,234,.97);box-shadow:0 4px 18px rgba(20,15,46,.07)}.card:nth-child(3) .ph,.card:nth-child(4) .ph{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 /* tablette */
 @media(max-width:1000px){
@@ -242,7 +265,7 @@ header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
 <header>
  <div class="wrap nav">
   <a class="logo" href="#top" aria-label="VenCraft-Pub">
-   <img src="images/logo-vencraft.png" width="34" height="34" alt="">
+   <img src="images/logo/logo-vencraft.png" width="34" height="34" alt="">
    <span>Ven<b>Craft-Pub</b></span>
   </a>
   <nav class="pill" aria-label="Navigation principale">
@@ -252,7 +275,7 @@ header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
   <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('m');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
  </div>
  <div class="nav-links" id="m" onclick="this.classList.remove('open')">
-  <a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#realisations">Réalisations</a><a href="#campagnes">Campagnes</a><a href="#methode">Méthode</a>
+  <a href="#top">Accueil</a><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#realisations">Réalisations</a><a href="#campagnes">Campagnes</a><a href="#methode">Méthode</a>
   <a href="https://wa.me/2250151030757" target="_blank" rel="noopener" style="color:var(--purple)">Devis sur WhatsApp</a>
  </div>
 </header>
@@ -269,9 +292,9 @@ header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
   </div>
  </div>
  <div class="collage">
-  <img class="c1" src="images/img-hero-site-ordinateur.png" width="1200" height="900" alt="Site d’hôtel réalisé sur ordinateur">
-  <img class="c2" src="images/img-hero-menu-mobile.png" width="600" height="1100" alt="Menu numérique d’un restaurant sur mobile">
-  <img class="c3" src="images/img-hero-boutique.png" width="800" height="500" alt="Boutique en ligne de mode">
+  <img class="c1" src="images/accueil/hero-site-ordinateur.png" width="1200" height="900" alt="Site d’hôtel réalisé sur ordinateur">
+  <img class="c2" src="images/accueil/hero-menu-mobile.png" width="600" height="1100" alt="Menu numérique d’un restaurant sur mobile">
+  <img class="c3" src="images/accueil/hero-boutique.png" width="800" height="500" alt="Boutique en ligne de mode">
  </div>
 </div>
 
@@ -318,14 +341,11 @@ header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
    <button class="on" data-f="all">Tout</button><button data-f="site">Sites</button><button data-f="menu">Menus</button><button data-f="boutique">Boutiques</button>
   </div>
  </div>
- <!-- Pour intégrer une réalisation : remplacer href="#" par l'adresse du projet,
-      et le bloc <div class="ph">…</div> par <img src="images/votre-image.jpg" alt="..."> -->
  <div class="grid">
-  <a class="card big" data-c="site" href="#"><div class="ph">realisation-01-site.jpg<small>Grande vignette · 1400 × 840 px · lien : adresse du site</small></div><div class="meta">Nom du projet 01<span class="tag">Site web</span></div></a>
-  <a class="card big" data-c="menu" href="#"><div class="ph">realisation-02-menu.jpg<small>Vignette · 1000 × 840 px · lien : adresse du menu</small></div><div class="meta">Nom du projet 02<span class="tag">Menu numérique</span></div></a>
-  <a class="card" data-c="boutique" href="#"><div class="ph">realisation-03-boutique.jpg<small>800 × 600 px</small></div><div class="meta">Nom du projet 03<span class="tag">Boutique</span></div></a>
-  <a class="card" data-c="site" href="#"><div class="ph">realisation-04-site.jpg<small>800 × 600 px</small></div><div class="meta">Nom du projet 04<span class="tag">Site web</span></div></a>
-  <a class="card" data-c="menu" href="#"><div class="ph">realisation-05-menu.jpg<small>800 × 600 px</small></div><div class="meta">Nom du projet 05<span class="tag">Menu numérique</span></div></a>
+  <a class="card big" data-c="site" href="https://vencraft-ci.github.io/hotel-azur/" target="_blank" rel="noopener" aria-label="Visiter le projet 01"><div class="ph img"><img src="images/realisations/realisation-01-hotel-azur.jpg" width="1400" height="840" alt="Site web de l’Hôtel Azur" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3l14 8-6.5 1.8L10 19z"/></svg>Cliquez pour visiter</span></div><div class="meta">Nom du projet 01<span class="tag">Site web</span></div></a>
+  <a class="card big" data-c="menu" href="https://vencraft-ci.github.io/patio-dor-menu/" target="_blank" rel="noopener" aria-label="Visiter le projet 02"><div class="ph img"><img src="images/realisations/realisation-02-patio-dor-menu.jpg" width="1000" height="840" alt="Menu numérique du restaurant Patio d’Or" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3l14 8-6.5 1.8L10 19z"/></svg>Cliquez pour visiter</span></div><div class="meta">Nom du projet 02<span class="tag">Menu numérique</span></div></a>
+  <a class="card" data-c="boutique" href="https://vencraft-ci.github.io/eclat-divoire/" target="_blank" rel="noopener" aria-label="Visiter le projet 03"><div class="ph img"><img src="images/realisations/realisation-03-eclat-divoire-boutique.jpg" width="800" height="600" alt="Boutique en ligne Éclat d’Ivoire" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3l14 8-6.5 1.8L10 19z"/></svg>Cliquez pour visiter</span></div><div class="meta">Nom du projet 03<span class="tag">Boutique</span></div></a>
+  <a class="card" data-c="menu" href="https://vencraft-ci.github.io/menu-savane-G/" target="_blank" rel="noopener" aria-label="Visiter le projet 04"><div class="ph img"><img src="images/realisations/realisation-04-savane-gourmande-menu.jpg" width="800" height="600" alt="Menu numérique La Savane Gourmande" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3l14 8-6.5 1.8L10 19z"/></svg>Cliquez pour visiter</span></div><div class="meta">Nom du projet 04<span class="tag">Menu numérique</span></div></a>
  </div>
 </div></section>
 
@@ -340,7 +360,7 @@ header.sc{box-shadow:0 8px 24px rgba(20,15,46,.08)}
    <li><b>3</b><div><strong>Mesurer</strong><span>Nous ajustons selon les résultats.</span></div></li>
   </ol>
  </div>
- <div class="poster"><img src="images/img-campagne-resultats.png" width="1000" height="1040" alt="Publication sponsorisée d’un traiteur sur Facebook" loading="lazy"></div>
+ <div class="poster"><img src="images/accueil/campagne-resultats.png" width="1000" height="1040" alt="Publication sponsorisée d’un traiteur sur Facebook" loading="lazy"></div>
 </div></section>
 
 <section id="methode"><div class="wrap">
